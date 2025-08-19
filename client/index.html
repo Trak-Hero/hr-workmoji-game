@@ -1,0 +1,110 @@
+<!-- client/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HR Workmoji Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+      }
+
+      #game-container {
+        width: 100vw;
+        height: 100vh;
+        display: block;
+      }
+
+      #shop-btn {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        padding: 6px 10px;
+        background-color: #fadadd;
+        border: none;
+        font-size: 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        z-index: 1000;
+      }
+
+      #furniture-shop-ui {
+        position: absolute;
+        top: 60px;
+        left: 20px;
+        width: 300px;
+        max-height: 80vh;
+        overflow-y: auto;
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 8px;
+        padding: 12px;
+        z-index: 1001;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      }
+
+      .shop-item {
+        margin-bottom: 10px;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 8px;
+      }
+
+      .shop-item h4 {
+        margin: 0;
+        font-size: 15px;
+      }
+
+      #gameUI {
+        position: fixed;
+        top: 12px;
+        right: 12px;
+        z-index: 9999;
+        background: rgba(0, 0, 0, 0.6);
+        padding: 8px 12px;
+        border-radius: 10px;
+        color: #fff;
+        font-family: 'Arial', sans-serif;
+        font-size: 16px;
+        display: flex;
+        gap: 16px;
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <button id="shop-btn">🛍️ Shop</button>
+    <div id="game-container"></div>
+    <script type="module" src="/src/main.js"></script>
+    <div id="furniture-shop-ui" style="display: none;">
+      <div id="furniture-shop-panel">
+        <h3>🪑 Furniture Shop</h3>
+        <div id="furniture-items-container"></div>
+      </div>
+    </div>
+
+    <div id="playerInfo" style="position: fixed; top: 10px; right: 10px; z-index: 9999; color: white; font-family: monospace; font-size: 14px; background: rgba(0,0,0,0.6); padding: 6px 10px; border-radius: 8px;">
+      <div id="usernameDisplay">👤 Player: N/A</div>
+      <div id="levelDisplay">🖋️ Level: 2</div>
+      <div id="tokenDisplay">🌑 Tokens: 220</div>
+    </div>
+  </body>
+<script>
+      // Ensure the game container fills the viewport
+      const gameContainer = document.getElementById('game-container');
+      gameContainer.style.width = window.innerWidth + 'px';
+      gameContainer.style.height = window.innerHeight + 'px';
+
+      // Handle window resize
+      window.addEventListener('resize', () => {
+        gameContainer.style.width = window.innerWidth + 'px';
+        gameContainer.style.height = window.innerHeight + 'px';
+      });
+    </script>
+  </body>
+</html>
