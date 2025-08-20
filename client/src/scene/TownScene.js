@@ -299,7 +299,7 @@ export default class TownScene extends Phaser.Scene {
             this.claimedHouse = idx;
 
             // ✅ Send claim to backend
-            const scriptURL = this.gameState.scriptUrl || 'https://script.google.com/macros/s/AKfycbzHkGZmUGs8F11Bsih1DWYFCHBqG8ZLEEsMThN_GrQ7j_pvTxSyW0b9y3LRiMPf-857/exec';
+            const scriptURL = this.gameState.scriptUrl || 'https://script.google.com/macros/s/AKfycbyxanr6xHShPqLs790isNG4PCvQO5KZ6dqAB-0wZOoqLjJxkS_3ejKjrAkV--nh8DTY/exec';
             const params = new URLSearchParams({
               action: 'claimHouse',
               username: this.gameState.player.username,

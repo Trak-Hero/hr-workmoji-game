@@ -3,7 +3,7 @@ import HomeScene from './scene/HomeScene';
 import TownScene from './scene/TownScene';
 import io from 'socket.io-client';
 
-const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHkGZmUGs8F11Bsih1DWYFCHBqG8ZLEEsMThN_GrQ7j_pvTxSyW0b9y3LRiMPf-857/exec';
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyxanr6xHShPqLs790isNG4PCvQO5KZ6dqAB-0wZOoqLjJxkS_3ejKjrAkV--nh8DTY/exec';
 
 let username = localStorage.getItem('phaser_username');
 if (!username) {
